@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Wood.EL_FNAN - معرض الأثاث</title>
+    <meta name="description" content="WoodCraft - معرض للأثاث والخشب بجودة عالية.">
+    <meta name="keywords" content="ركنة, أنتريه, نجارة, أثاث, غرف نوم, مكاتب, خشب">
+    <meta name="author" content="WoodCraft">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom right, #fdf6e3, #f5deb3);
+            margin: 0;
+            padding: 0;
+            color: #3e2723;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+            background: #6d4c41;
+            color: #fff;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h2 {
+            font-size: 20px;
+            margin: 10px 0;
+        }
+
+        .phone {
+            margin: 10px 0;
+            font-weight: bold;
+            color: #4e342e;
+        }
+
+        .card button {
+            background: #6d4c41;
+            color: #fff;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background: #4e342e;
+        }
+
+        .btn-23,
+        .btn-23 *,
+        .btn-23:after,
+        .btn-23:before {
+            border: 0 solid;
+            box-sizing: border-box;
+        }
+
+        .btn-23 {
+            background-color: #000;
+            color: #fff;
+            cursor: pointer;
+            font-weight: 900;
+            border-radius: 99rem;
+            padding: 0.8rem 3rem;
+            overflow: hidden;
+            position: relative;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+
+        .btn-23 span {
+            display: grid;
+            inset: 0;
+            place-items: center;
+            position: absolute;
+            transition: opacity 0.2s ease;
+        }
+
+        .btn-23 .marquee {
+            --spacing: 5em;
+            --start: 0em;
+            --end: 5em;
+            animation: marquee 1s linear infinite paused;
+            opacity: 0;
+            position: relative;
+            text-shadow: #fff var(--spacing) 0, #fff calc(var(--spacing) * -1) 0,
+                #fff calc(var(--spacing) * -2) 0;
+        }
+
+        .btn-23:hover .marquee {
+            animation-play-state: running;
+            opacity: 1;
+        }
+
+        .btn-23:hover .text {
+            opacity: 0;
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(var(--start));
+            }
+
+            100% {
+                transform: translateX(var(--end));
+            }
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #6d4c41;
+            color: #fff;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🌲 Wood.EL_FNAN</h1>
+    </header>
+
+    <section class="products">
+        <div class="card">
+            <img src="./images/ركنه.jpeg" alt=ركنة">
+            <h2>ركنة</h2>
+            <p class="phone">📞 01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انتريه.jpeg" alt="أنتريه">
+            <h2>أنتريه</h2>
+            <p class="phone">📞 01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/غرفه نوم.jpeg" alt="غرفة نوم">
+            <h2>غرفة نوم</h2>
+            <p class="phone">📞 01123103892</p>
+            <button class="btn-23" aria-label="ابدأ تجربة الخل وصودا الخبز">
+                <span class="text">تواصل الان</span>
+                <span class="marquee" aria-hidden="true">تواصل الان</span>
+            </button>
+        </div>
+        <div class="card">
+            <img src="./images/مكتب خشب.jpeg" alt="مكتب خشب">
+            <h2>مكتب خشب</h2>
+            <p class="phone">📞 01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/سفره.jpeg" alt="سفرة">
+            <h2>سفرة</h2>
+            <p class="phone">📞 01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/مكتبه.jpeg" alt="مكتبة">
+            <h2>مكتبة</h2>
+            <p class="phone">📞 01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/سرير.jpeg" alt="سرير خشب">
+            <h2>سرير خشب</h2>
+            <p class="phone">📞 01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/كرسي خشب.jpeg" alt="كرسي خشب">
+            <h2>كرسي خشب</h2>
+            <p class="phone">📞 01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0001.JPG" alt="باب خشب">
+            <h2>باب خشب</h2>
+            <p class="phone">📞 01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0002.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0003.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0004.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0005.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0006.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0007.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0008.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0009.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0010.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0011.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0012.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0013.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0014.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0015.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0016.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0017.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0018.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0019.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0020.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0021.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0022.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0023.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0024.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0025.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0026.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0027.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0028.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0029.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0030.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0031.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0032.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0033.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0034.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0035.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0036.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0037.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0038.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0039.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0040.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0041.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0042.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0043.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0044.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/ابواب/0045.JPG" alt="باب الخشب">
+            <h2>باب الخشب</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+
+        <div class="card">
+            <img src="./images/انترية/0002.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0003.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0004.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0005.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0006.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0007.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0008.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0009.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0010.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0011.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0012.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0013.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0014.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0015.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0016.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0017.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0018.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0019.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0020.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0021.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0022.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0023.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0024.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0025.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0026.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0027.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0028.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0029.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0030.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0031.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0032.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="./images/انترية/0033.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="images/جلوس .. استقبلات .. صالات/1 (3).JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="images/جلوس .. استقبلات .. صالات/1.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+        <div class="card">
+            <img src="images/جلوس .. استقبلات .. صالات/جلوس- استقبال003.JPG" alt="انترية">
+            <h2>انترية</h2>
+            <p class="phone">01123103892</p>
+            <button onclick="window.location.href='tel:01123103892'">تواصل الآن</button>
+        </div>
+
+
+    </section>
+
+
+    <footer>
+        © 2025 Wood.EL_FNAN - جميع الحقوق محفوظة
+    </footer>
+
+</body>
+
+</html>g
